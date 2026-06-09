@@ -1,0 +1,17 @@
+class Pessoa {
+    constructor(nome, idade, email){
+        this.nome = nome;
+        this.idade = idade;
+        this.email = email;
+    }
+
+    apresentar(){
+        console.log( `Olá, meu nome é ${this.nome} e eu tenho ${this.idade} anos, e meu email é ${this.email} .`);
+
+    }
+
+    fazerAniversario(){
+        this.idade += 1;
+    }
+
+}
